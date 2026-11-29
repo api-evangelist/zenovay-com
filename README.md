@@ -1,4 +1,4 @@
-# zenovay-com
+# Zenovay
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,140 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-zenovay-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://zenovay.com/
+Zenovay provides revenue-focused analytics for startups, helping entrepreneurs track marketing channels, customer acquisition, and real-time revenue. The platform offers a 2‑minute setup, visual dashboards, and tools to score visitor value, optimize ROI, and simplify analytics compared to traditional solutions like Google Analytics.
+
+**Areas:** Analytics · SaaS · Revenue · Startup · Marketing
+
+## Zenovay on APIs.io
+
+Everything profiled for Zenovay is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/zenovay-com/](https://apis.io/providers/zenovay-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Zenovay Analytics API](https://apis.io/apis/zenovay-com/zenovay-analytics-api/) — Analytics API documented at Zenovay Docs
+- [Zenovay API](https://apis.io/apis/zenovay-com/zenovay-com-api/) — Zenovay API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-29); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Zenovay Com Webhooks](https://apis.io/asyncapis/zenovay-com/zenovay-com-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiExternalV1AnalyticsWebsiteidResponse](https://apis.io/schemas/zenovay-com/zenovay-com-get-api-external-v1-analytics-websiteid-response/)
+- [GetERealtimeWebsiteidResponse](https://apis.io/schemas/zenovay-com/zenovay-com-get-erealtime-websiteid-response/)
+- [GetEStatsTrackingcodeResponse](https://apis.io/schemas/zenovay-com/zenovay-com-get-estats-trackingcode-response/)
+- [GetETrackingcodeStatusResponse](https://apis.io/schemas/zenovay-com/zenovay-com-get-etrackingcode-status-response/)
+- [GetTrackRealtimeWebsiteidResponse](https://apis.io/schemas/zenovay-com/zenovay-com-get-track-realtime-websiteid-response/)
+- [GetWebsitesResponse](https://apis.io/schemas/zenovay-com/zenovay-com-get-websites-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Zenovay Com Context](https://apis.io/jsonld/zenovay-com/zenovay-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Zenovay API Rules](https://apis.io/rules/zenovay-com/zenovay-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Zenovay Authentication](https://apis.io/security/zenovay-com/zenovay-com-authentication/)
+- [Zenovay Domain Security](https://apis.io/security/zenovay-com/zenovay-com-domain-security/)
+- [Zenovay Vulnerability Disclosure](https://apis.io/security/zenovay-com/zenovay-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Zenovay Plans Pricing](https://apis.io/plans/zenovay-com/zenovay-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://zenovay.com/)
+- [Documentation](https://docs.zenovay.com/)
+- [Getting started](https://docs.zenovay.com/en/getting-started/quick-start)
+- [API reference](https://docs.zenovay.com/en/api/external-api/)
+- [Pricing](https://zenovay.com/en/pricing/)
+- [Support](https://help.zenovay.com)
+- [Changelog](https://docs.zenovay.com/changelog)
+- [Blog](https://zenovay.com/en/blog/)
+- [Security](https://zenovay.com/en/legal/security/)
+- [Terms of service](https://zenovay.com/legal/terms/)
+- [Privacy policy](https://zenovay.com/legal/privacy)
+- [GitHub](https://github.com/zenovay)
+- [Status](https://status.zenovay.com)
+
+## API Evangelist rating
+
+**Kin Score 64.4** — strong · rubric 0.30.0 · scored 2026-11-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 64.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 64.3 |
+| Access clarity | 48.5 |
+
+**Agent readiness 48.1** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | yes |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | served (partial credit) |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/zenovay-com/](https://apis.io/providers/zenovay-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Zenovay: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/zenovay-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
